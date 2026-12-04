@@ -22,7 +22,7 @@ Kelime Sayacı: Uygulamaya eklenen toplam kelime sayısını gösterir.
 
 Kolay Kullanım: Sade ve kullanıcı dostu arayüzü sayesinde pratik bir kullanım sunar.
 * <img width="333" height="747" alt="Ekran görüntüsü 2026-12-04 224545" src="https://github.com/user-attachments/assets/2ecd62fe-f46c-41bd-9f62-48fba14a1469" />
-*<img width="329" height="741" alt="Ekran görüntüsü 2026-12-04 224559" src="https://github.com/user-attachments/assets/0a8064b7-ae21-4015-839d-50d41298e6a4" />
+
 
 
 
